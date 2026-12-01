@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="Princípios de engenharia">
+<title>Princípios de engenharia</title>
+<rect x="0.5" y="0.5" width="283" height="149" rx="12" fill="#12161b" stroke="#232a33"/>
+<rect x="20" y="22" width="28" height="4" rx="2" fill="#3ddc97"/>
+<text x="264" y="30" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#8b95a3">01</text>
+<text x="20" y="62" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="700" letter-spacing="1.5" fill="#3ddc97">ALTO DESEMPENHO</text>
+<text x="20" y="94" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#e6e9ee">Latência de milissegundos</text>
+<text x="20" y="116" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#e6e9ee">e ingestão sem bloqueios.</text>
+<rect x="308.5" y="0.5" width="283" height="149" rx="12" fill="#12161b" stroke="#232a33"/>
+<rect x="328" y="22" width="28" height="4" rx="2" fill="#3ddc97"/>
+<text x="572" y="30" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#8b95a3">02</text>
+<text x="328" y="62" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="700" letter-spacing="1.5" fill="#3ddc97">TOLERÂNCIA A FALHAS</text>
+<text x="328" y="94" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#e6e9ee">Segurança por consenso e</text>
+<text x="328" y="116" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#e6e9ee">estado auto-recuperável.</text>
+<rect x="616.5" y="0.5" width="283" height="149" rx="12" fill="#12161b" stroke="#232a33"/>
+<rect x="636" y="22" width="28" height="4" rx="2" fill="#3ddc97"/>
+<text x="880" y="30" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#8b95a3">03</text>
+<text x="636" y="62" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="700" letter-spacing="1.5" fill="#3ddc97">SEM BLOAT</text>
+<text x="636" y="94" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#e6e9ee">Simpatia mecânica e</text>
+<text x="636" y="116" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#e6e9ee">abstrações mínimas.</text>
+</svg>

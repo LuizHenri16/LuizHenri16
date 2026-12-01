@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="392" viewBox="0 0 900 392" role="img" aria-label="Competências técnicas">
+<title>Competências técnicas</title>
+<rect x="0.5" y="0.5" width="899" height="391" rx="16" fill="#0b0d10" stroke="#232a33"/>
+<rect x="0.5" y="0.5" width="899" height="40" rx="16" fill="#12161b" stroke="#232a33"/>
+<rect x="1" y="24" width="898" height="16" fill="#12161b"/>
+<rect x="0" y="40" width="900" height="1" fill="#232a33"/>
+<rect x="24" y="16" width="9" height="9" rx="2" fill="#ff5f57"/>
+<rect x="42" y="16" width="9" height="9" rx="2" fill="#febc2e"/>
+<rect x="60" y="16" width="9" height="9" rx="2" fill="#28c840"/>
+<text x="450" y="25" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#8b95a3">~/competencias-tecnicas</text>
+<text x="32" y="83" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#3ddc97">01</text>
+<text x="64" y="83" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#e6e9ee">BACKEND</text>
+<rect x="230" y="64" width="64" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="242" y="75" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="256" y="84" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">Java</text>
+<rect x="304" y="64" width="121" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="316" y="75" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="330" y="84" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">Spring Boot</text>
+<rect x="435" y="64" width="113" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="447" y="75" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="461" y="84" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">TypeScript</text>
+<rect x="558" y="64" width="88" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="570" y="75" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="584" y="84" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">Node.js</text>
+<rect x="656" y="64" width="80" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="668" y="75" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="682" y="84" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">NestJS</text>
+<rect x="746" y="64" width="48" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="758" y="75" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="772" y="84" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">Go</text>
+<rect x="24" y="114" width="852" height="1" fill="#232a33"/>
+<text x="32" y="147" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#3ddc97">02</text>
+<text x="64" y="147" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#e6e9ee">FRONTEND</text>
+<rect x="230" y="128" width="64" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="242" y="139" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="256" y="148" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">HTML</text>
+<rect x="304" y="128" width="56" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="316" y="139" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="330" y="148" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">CSS</text>
+<rect x="370" y="128" width="129" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="382" y="139" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="396" y="148" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">Tailwind CSS</text>
+<rect x="509" y="128" width="72" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="521" y="139" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="535" y="148" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">React</text>
+<rect x="591" y="128" width="88" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="603" y="139" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="617" y="148" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">Next.js</text>
+<rect x="24" y="178" width="852" height="1" fill="#232a33"/>
+<text x="32" y="211" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#3ddc97">03</text>
+<text x="64" y="211" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#e6e9ee">DEVOPS</text>
+<rect x="230" y="192" width="80" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="242" y="203" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="256" y="212" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">Docker</text>
+<rect x="320" y="192" width="113" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="332" y="203" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="346" y="212" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">Docker Hub</text>
+<rect x="443" y="192" width="145" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="455" y="203" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="469" y="212" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">GitHub Actions</text>
+<rect x="598" y="192" width="72" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="610" y="203" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="624" y="212" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">Linux</text>
+<rect x="680" y="192" width="72" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="692" y="203" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="706" y="212" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">Nginx</text>
+<rect x="24" y="242" width="852" height="1" fill="#232a33"/>
+<text x="32" y="275" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#3ddc97">04</text>
+<text x="64" y="275" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#e6e9ee">BANCO DE DADOS</text>
+<rect x="230" y="256" width="113" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="242" y="267" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="256" y="276" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">PostgreSQL</text>
+<rect x="353" y="256" width="72" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="365" y="267" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="379" y="276" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">MySQL</text>
+<rect x="24" y="306" width="852" height="1" fill="#232a33"/>
+<text x="32" y="339" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#3ddc97">05</text>
+<text x="64" y="339" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#e6e9ee">PRÁTICAS</text>
+<rect x="230" y="320" width="56" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="242" y="331" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="256" y="340" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">POO</text>
+<rect x="296" y="320" width="113" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="308" y="331" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="322" y="340" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">Clean Code</text>
+<rect x="419" y="320" width="72" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="431" y="331" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="445" y="340" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">SOLID</text>
+<rect x="501" y="320" width="104" height="30" rx="8" fill="#12161b" stroke="#232a33"/>
+<rect x="513" y="331" width="7" height="7" rx="3.5" fill="#3ddc97"/>
+<text x="527" y="340" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#e6e9ee">AI Agents</text>
+</svg>

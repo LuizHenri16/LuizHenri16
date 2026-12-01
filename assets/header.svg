@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Luiz Henrique, Engenheiro de Software">
+  <title>Luiz Henrique | Engenheiro de Software</title>
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <rect width="30" height="30" fill="#0b0d10"/>
+      <rect x="0" y="0" width="30" height="1" fill="#141a21"/>
+      <rect x="0" y="0" width="1" height="30" fill="#141a21"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="280" rx="16" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="899" height="279" rx="16" fill="none" stroke="#232a33"/>
+
+  <!-- barra de janela -->
+  <rect x="0.5" y="0.5" width="899" height="40" rx="16" fill="#12161b" stroke="#232a33"/>
+  <rect x="1" y="24" width="898" height="16" fill="#12161b"/>
+  <rect x="0" y="40" width="900" height="1" fill="#232a33"/>
+  <rect x="24" y="16" width="9" height="9" rx="2" fill="#ff5f57"/>
+  <rect x="42" y="16" width="9" height="9" rx="2" fill="#febc2e"/>
+  <rect x="60" y="16" width="9" height="9" rx="2" fill="#28c840"/>
+  <text x="450" y="25" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#8b95a3">~/luizhenri16/perfil.md</text>
+
+  <!-- chaves e nome -->
+  <text x="48" y="140" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="64" font-weight="700" fill="#3ddc97">{</text>
+  <text x="96" y="136" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="52" font-weight="800" letter-spacing="3" fill="#e6e9ee">LUIZ HENRIQUE</text>
+  <text x="560" y="140" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="64" font-weight="700" fill="#3ddc97">}</text>
+
+  <!-- cargo -->
+  <rect x="48" y="164" width="4" height="22" rx="2" fill="#3ddc97"/>
+  <text x="64" y="181" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="15" letter-spacing="2" fill="#3ddc97">ENGENHEIRO DE SOFTWARE / ARQUITETO DE SISTEMAS</text>
+
+  <!-- tagline -->
+  <text x="48" y="222" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#e6e9ee">Construindo sistemas escaláveis com foco em alto desempenho</text>
+  <text x="48" y="246" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#e6e9ee">e arquitetura limpa.</text>
+
+  <!-- selo de localização -->
+  <rect x="660" y="214" width="192" height="30" rx="15" fill="#12161b" stroke="#232a33"/>
+  <rect x="676" y="225" width="8" height="8" rx="4" fill="#3ddc97"/>
+  <text x="692" y="234" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#8b95a3">12°53′S 38°19′W</text>
+</svg>
