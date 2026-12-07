@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-labelledby="title">
+  <title id="title">Em aprendizado contínuo e contato</title>
+  <rect x="1" y="1" width="898" height="118" rx="14" fill="#0B0D10" stroke="#26303B"/>
+  <text x="24" y="31" fill="#E6EDF3" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1">EXPLORANDO</text>
+  <text x="24" y="56" fill="#89939F" font-family="'Segoe UI',Arial,sans-serif" font-size="13">Engenharia mobile · ecossistema Go · IA aplicada · arquitetura · infraestrutura e DevOps</text>
+  <path d="M24 72h852" stroke="#26303B"/>
+  <text x="24" y="99" fill="#3DDC97" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" letter-spacing="1">CONTATO</text>
+  <text x="122" y="99" fill="#E6EDF3" font-family="'Segoe UI',Arial,sans-serif" font-size="13">GitHub · github.com/LuizHenri16</text>
+  <text x="470" y="99" fill="#E6EDF3" font-family="'Segoe UI',Arial,sans-serif" font-size="13">LinkedIn · linkedin.com/in/luizhenrique-dev16</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="178" viewBox="0 0 900 178" role="img" aria-labelledby="title">
+  <title id="title">Como penso e construo software</title>
+  <rect x="1" y="1" width="898" height="176" rx="14" fill="#FFFFFF" stroke="#D3DCE4"/>
+  <g fill="#F4F6F8" stroke="#D3DCE4"><rect x="14" y="14" width="278" height="150" rx="10"/><rect x="311" y="14" width="278" height="150" rx="10"/><rect x="608" y="14" width="278" height="150" rx="10"/></g>
+  <g fill="#087A50" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" letter-spacing="1"><text x="32" y="42">01 / PRODUTO</text><text x="329" y="42">02 / ENGENHARIA</text><text x="626" y="42">03 / ENTREGA</text></g>
+  <g fill="#17212B" font-family="'Segoe UI',Arial,sans-serif" font-size="17" font-weight="700"><text x="32" y="72">Entender o problema</text><text x="329" y="72">Projetar para evoluir</text><text x="626" y="72">Operar em produção</text></g>
+  <g fill="#596673" font-family="'Segoe UI',Arial,sans-serif" font-size="13"><text x="32" y="101"><tspan x="32">Entender necessidades reais,</tspan><tspan x="32" dy="19">priorizar valor e pensar na</tspan><tspan x="32" dy="19">experiência de quem usa.</tspan></text><text x="329" y="101"><tspan x="329">Full stack, arquitetura, APIs,</tspan><tspan x="329" dy="19">dados e software sustentável</tspan><tspan x="329" dy="19">para manter e melhorar.</tspan></text><text x="626" y="101"><tspan x="626">Linux, Docker, VPS, CI/CD,</tspan><tspan x="626" dy="19">deploy, observabilidade e uso</tspan><tspan x="626" dy="19">responsável de recursos.</tspan></text></g>
+</svg>

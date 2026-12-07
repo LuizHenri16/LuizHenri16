@@ -1,21 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="Princípios de engenharia">
-<title>Princípios de engenharia</title>
-<rect x="0.5" y="0.5" width="283" height="149" rx="12" fill="#12161b" stroke="#232a33"/>
-<rect x="20" y="22" width="28" height="4" rx="2" fill="#3ddc97"/>
-<text x="264" y="30" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#8b95a3">01</text>
-<text x="20" y="62" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="700" letter-spacing="1.5" fill="#3ddc97">ALTO DESEMPENHO</text>
-<text x="20" y="94" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#e6e9ee">Latência de milissegundos</text>
-<text x="20" y="116" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#e6e9ee">e ingestão sem bloqueios.</text>
-<rect x="308.5" y="0.5" width="283" height="149" rx="12" fill="#12161b" stroke="#232a33"/>
-<rect x="328" y="22" width="28" height="4" rx="2" fill="#3ddc97"/>
-<text x="572" y="30" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#8b95a3">02</text>
-<text x="328" y="62" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="700" letter-spacing="1.5" fill="#3ddc97">TOLERÂNCIA A FALHAS</text>
-<text x="328" y="94" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#e6e9ee">Segurança por consenso e</text>
-<text x="328" y="116" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#e6e9ee">estado auto-recuperável.</text>
-<rect x="616.5" y="0.5" width="283" height="149" rx="12" fill="#12161b" stroke="#232a33"/>
-<rect x="636" y="22" width="28" height="4" rx="2" fill="#3ddc97"/>
-<text x="880" y="30" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#8b95a3">03</text>
-<text x="636" y="62" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="700" letter-spacing="1.5" fill="#3ddc97">SEM BLOAT</text>
-<text x="636" y="94" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#e6e9ee">Simpatia mecânica e</text>
-<text x="636" y="116" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#e6e9ee">abstrações mínimas.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="178" viewBox="0 0 900 178" role="img" aria-labelledby="title">
+  <title id="title">Como penso e construo software</title>
+  <rect x="1" y="1" width="898" height="176" rx="14" fill="#0B0D10" stroke="#26303B"/>
+  <g fill="#11151B" stroke="#26303B"><rect x="14" y="14" width="278" height="150" rx="10"/><rect x="311" y="14" width="278" height="150" rx="10"/><rect x="608" y="14" width="278" height="150" rx="10"/></g>
+  <g fill="#3DDC97" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" letter-spacing="1"><text x="32" y="42">01 / PRODUTO</text><text x="329" y="42">02 / ENGENHARIA</text><text x="626" y="42">03 / ENTREGA</text></g>
+  <g fill="#E6EDF3" font-family="'Segoe UI',Arial,sans-serif" font-size="17" font-weight="700"><text x="32" y="72">Entender o problema</text><text x="329" y="72">Projetar para evoluir</text><text x="626" y="72">Operar em produção</text></g>
+  <g fill="#89939F" font-family="'Segoe UI',Arial,sans-serif" font-size="13"><text x="32" y="101"><tspan x="32">Entender necessidades reais,</tspan><tspan x="32" dy="19">priorizar valor e pensar na</tspan><tspan x="32" dy="19">experiência de quem usa.</tspan></text><text x="329" y="101"><tspan x="329">Full stack, arquitetura, APIs,</tspan><tspan x="329" dy="19">dados e software sustentável</tspan><tspan x="329" dy="19">para manter e melhorar.</tspan></text><text x="626" y="101"><tspan x="626">Linux, Docker, VPS, CI/CD,</tspan><tspan x="626" dy="19">deploy, observabilidade e uso</tspan><tspan x="626" dy="19">responsável de recursos.</tspan></text></g>
 </svg>

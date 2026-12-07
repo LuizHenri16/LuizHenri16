@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="174" viewBox="0 0 900 174" role="img" aria-labelledby="title">
+  <title id="title">Experiência prática construindo e mantendo software</title>
+  <rect x="1" y="1" width="898" height="172" rx="14" fill="#0B0D10" stroke="#26303B"/>
+  <text x="24" y="34" fill="#E6EDF3" font-family="'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1">DA IMPLEMENTAÇÃO À OPERAÇÃO</text>
+  <text x="24" y="65" fill="#89939F" font-family="'Segoe UI',Arial,sans-serif" font-size="13">Decisões de arquitetura, backend, infraestrutura, deploy e manutenção com foco em desempenho e evolução.</text>
+  <path d="M24 83h852" stroke="#26303B"/>
+  <text x="24" y="111" fill="#3DDC97" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" letter-spacing="1">OTIMIZAÇÃO DOCUMENTADA · A CIÊNCIA DA LUA</text>
+  <text x="24" y="146" fill="#E6EDF3" font-family="'Segoe UI',Arial,sans-serif" font-size="14">Limite de memória configurado</text>
+  <text x="876" y="145" text-anchor="end" fill="#89939F" font-family="'JetBrains Mono',Consolas,monospace" font-size="14">3.912 MiB</text>
+  <path d="M732 140h38m-8-6 8 6-8 6" fill="none" stroke="#3DDC97" stroke-width="2"/>
+  <text x="876" y="163" text-anchor="end" fill="#3DDC97" font-family="'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="700">704 MiB</text>
+</svg>

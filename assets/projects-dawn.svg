@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="396" viewBox="0 0 900 396" role="img" aria-labelledby="title desc">
+  <title id="title">Projetos em destaque</title><desc id="desc">A Ciência da Lua, Pulse e TopoDesk.</desc>
+  <rect x="1" y="1" width="898" height="394" rx="14" fill="#FFFFFF" stroke="#D3DCE4"/>
+  <g fill="#F4F6F8" stroke="#D3DCE4"><rect x="16" y="16" width="868" height="120" rx="10"/><rect x="16" y="148" width="278" height="120" rx="10"/><rect x="311" y="148" width="278" height="120" rx="10"/><rect x="606" y="148" width="278" height="120" rx="10"/></g>
+  <g fill="#087A50" font-family="'JetBrains Mono',Consolas,monospace" font-size="9" letter-spacing=".7"><text x="34" y="39">01 / PRODUTO EM PRODUÇÃO</text><text x="31" y="171">02 / ANDROID · OFFLINE-FIRST</text><text x="326" y="171">03 / DESKTOP · TOPOGRAFIA</text><text x="621" y="171">04 / SISTEMA DE GESTÃO</text></g>
+  <g fill="#17212B" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="700"><text x="34" y="68">A Ciência da Lua</text><text x="31" y="202">Pulse</text><text x="326" y="202">TopoDesk</text><text x="621" y="202">Fitzone</text></g>
+  <g fill="#596673" font-family="'Segoe UI',Arial,sans-serif" font-size="11"><text x="34" y="91">SaaS de materiais didáticos, desenvolvido de ponta a ponta: pagamentos, webhooks,</text><text x="34" y="108">autenticação, clientes, operação em produção e migração do backend Node.js para Go.</text><text x="31" y="226">App fitness nativo com</text><text x="31" y="243">treinos e histórico offline-first.</text><text x="326" y="226">Desktop para levantamento</text><text x="326" y="243">topográfico e processamento.</text><text x="621" y="226">Sistema ERP para</text><text x="621" y="243">gestão empresarial.</text></g>
+  <g fill="#596673" font-family="'JetBrains Mono',Consolas,monospace" font-size="9"><text x="31" y="261">Kotlin · Compose · Room · DataStore</text><text x="326" y="261">React · TypeScript · Go · Wails</text><text x="621" y="261">FITZONE</text></g>
+  <text x="34" y="128" fill="#087A50" font-family="'JetBrains Mono',Consolas,monospace" font-size="10">Next.js · Go · PostgreSQL · Docker · Nginx · Cloudflare · Mercado Pago</text>
+  <rect x="16" y="280" width="868" height="98" rx="10" fill="#F4F6F8" stroke="#D3DCE4"/>
+  <text x="34" y="305" fill="#087A50" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" letter-spacing="1">ENGENHARIA EM PRODUÇÃO</text>
+  <text x="34" y="331" fill="#17212B" font-family="'Segoe UI',Arial,sans-serif" font-size="13">Integração de pagamentos e webhooks · Arquitetura full stack · Deploy e manutenção</text>
+  <text x="34" y="356" fill="#596673" font-family="'JetBrains Mono',Consolas,monospace" font-size="11">Migração de backend Node.js → Go · Otimização de infraestrutura documentada abaixo</text>
+</svg>

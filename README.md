@@ -1,50 +1,39 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-dawn.svg">
+  <img src="./assets/header.svg" alt="Luiz Henrique Bastos Santana, Product Engineer. Construo produtos da ideia à produção com engenharia full stack, infraestrutura e pensamento de produto." width="100%">
+</picture>
 
-<img src="./assets/header.svg" alt="Luiz Henrique, Engenheiro de Software" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-dawn.svg">
+  <img src="./assets/pillars.svg" alt="Filosofia de engenharia: entender problemas e valor para o usuário; projetar software full stack sustentável; operar com infraestrutura e entrega confiáveis." width="100%">
+</picture>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-dawn.svg">
+  <img src="./assets/stack.svg" alt="Stack por área: frontend, backend e APIs, banco de dados e mobile, infraestrutura e ferramentas." width="100%">
+</picture>
 
-## Olá, eu sou o Luiz 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-dawn.svg">
+  <img src="./assets/projects.svg" alt="Projetos: A Ciência da Lua, SaaS de materiais didáticos; Pulse, aplicativo fitness Android offline-first; TopoDesk, software desktop para topografia; Fitzone, ERP." width="100%">
+</picture>
 
-Desenvolvedor full stack de Salvador, Bahia. Minha abordagem é transformar problemas complexos em sistemas limpos, estruturados e fáceis de manter. Acredito que arquitetura de software e código limpo são essenciais para construir aplicações confiáveis, que crescem sem dor.
+[A Ciência da Lua](https://acienciadalua.com.br/) · [Pulse](https://luizhenri16.github.io/Pulse/)
 
-Construo produtos completos do zero, do frontend ao backend, passando por DevOps e infraestrutura própria com Docker Compose e Nginx, e gosto de medir o que entrego: no projeto **A Ciência da Lua**, a otimização reduziu o limite de RAM total de **3.912 MiB para 704 MiB**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/experience.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/experience-dawn.svg">
+  <img src="./assets/experience.svg" alt="Experiência prática em arquitetura, backend, infraestrutura, deploy e manutenção. Otimização documentada do limite de memória do projeto A Ciência da Lua: de 3.912 MiB para 704 MiB." width="100%">
+</picture>
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contact.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contact-dawn.svg">
+  <img src="./assets/contact.svg" alt="Explorando engenharia mobile, ecossistema Go, IA aplicada, arquitetura e DevOps. Contato por GitHub e LinkedIn." width="100%">
+</picture>
 
-<img src="./assets/pillars.svg" alt="Alto desempenho, tolerância a falhas e sem bloat" width="100%" />
-
-</div>
-
-## Tecnologias
-
-<div align="center">
-
-<img src="./assets/stack.svg" alt="Competências técnicas: backend, frontend, DevOps, banco de dados e práticas" width="100%" />
-
-</div>
-
-## Projetos
-
-| Projeto | Descrição | Stack |
-| --- | --- | --- |
-| [**A Ciência da Lua**](https://acienciadalua.com.br/) | E-commerce de materiais didáticos de Ciências, em produção | Next.js, TypeScript, Tailwind, Go, PostgreSQL, Docker, Cloudflare |
-| [**MovieMatch**](https://luizhenri16.github.io/Moviematch-landingpage/) | App mobile para guardar filmes favoritos e avaliar com a sua dupla | Kotlin, Supabase, PostgreSQL |
-| [**Pulse**](https://luizhenri16.github.io/Pulse/) | App fitness offline-first com 400+ exercícios e execução guiada de treinos | Kotlin, Room, Jetpack Compose, Material 3 |
-
-## Formação
-
-- **Técnico em Desenvolvimento de Sistemas**, SENAC EAD (2023 a 2025), concluído
-- **Bacharelado em Engenharia de Software**, Descomplica (2026 a 2030), em andamento
-
-## Contato
-
-<div align="center">
-
-[![Portfólio](https://img.shields.io/badge/Portfólio-0b0d10?style=for-the-badge&logo=githubpages&logoColor=3ddc97)](https://luizhenri16.github.io/meuPortfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0b0d10?style=for-the-badge&logo=linkedin&logoColor=3ddc97)](https://www.linkedin.com/in/luizhenrique-dev16)
-[![E-mail](https://img.shields.io/badge/E--mail-0b0d10?style=for-the-badge&logo=gmail&logoColor=3ddc97)](mailto:lbastos722@gmail.com)
-
-<sub>“A simplicidade é pré-requisito para confiabilidade.” · Edsger W. Dijkstra</sub>
-
-</div>
+[GitHub](https://github.com/LuizHenri16) · [LinkedIn](https://linkedin.com/in/luizhenrique-dev16)
