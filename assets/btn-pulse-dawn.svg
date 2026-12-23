@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="97" height="34" viewBox="0 0 97 34" role="img" aria-labelledby="btn-btn-pulse-t">
+  <title id="btn-btn-pulse-t">Pulse</title>
+  <rect x="0.75" y="0.75" width="95.5" height="32.5" rx="8" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/>
+  <g transform="translate(12 10) scale(0.88)"><rect x="4" y="1.6" width="8" height="12.8" rx="1.8" fill="none" stroke="#0D9488" stroke-width="1.55"/><path d="M6.8 12.1h2.4" stroke="#0D9488" stroke-width="1.55" stroke-linecap="round"/></g>
+  <text x="32" y="21.2" fill="#1F2328" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" font-weight="700">Pulse</text>
+  <g transform="translate(75 10.5) scale(0.81)"><path d="M4.8 11.2 11.2 4.8M6.2 4.8h5v5" fill="none" stroke="#57606A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

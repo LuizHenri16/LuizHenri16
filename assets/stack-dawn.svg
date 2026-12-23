@@ -1,10 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="316" viewBox="0 0 900 316" role="img" aria-labelledby="title desc">
-  <title id="title">Tecnologias e ferramentas</title><desc id="desc">Stack agrupada por área; a seleção reflete tecnologias usadas em projetos, sem indicar níveis iguais de proficiência.</desc>
-  <rect x="1" y="1" width="898" height="314" rx="14" fill="#FFFFFF" stroke="#D3DCE4"/>
-  <text x="24" y="34" fill="#17212B" font-family="'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1">STACK &amp; FERRAMENTAS</text>
-  <text x="876" y="34" text-anchor="end" fill="#596673" font-family="'JetBrains Mono',Consolas,monospace" font-size="10">TECNOLOGIAS APLICADAS EM PROJETOS</text>
-  <g fill="#F4F6F8" stroke="#D3DCE4"><rect x="16" y="52" width="426" height="112" rx="10"/><rect x="458" y="52" width="426" height="112" rx="10"/><rect x="16" y="178" width="426" height="120" rx="10"/><rect x="458" y="178" width="426" height="120" rx="10"/></g>
-  <g fill="#087A50" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" letter-spacing="1"><text x="34" y="77">FRONTEND</text><text x="476" y="77">BACKEND &amp; APIs</text><text x="34" y="203">DADOS &amp; MOBILE</text><text x="476" y="203">INFRA &amp; FERRAMENTAS</text></g>
-  <g fill="#17212B" font-family="'JetBrains Mono',Consolas,monospace" font-size="12"><text x="34" y="106">React · Next.js · TypeScript · JavaScript</text><text x="34" y="133">Tailwind CSS · HTML · CSS</text><text x="476" y="106">Go · Node.js · NestJS</text><text x="476" y="133">Java · Spring Boot · REST APIs</text><text x="34" y="232">PostgreSQL · MySQL · Supabase</text><text x="34" y="260">Kotlin · Android · Compose · Room · DataStore</text><text x="476" y="232">Linux · Docker · Nginx · Cloudflare · VPS</text><text x="476" y="260">CI/CD · Git · GitHub · GitLab</text></g>
-  <text x="24" y="286" fill="#596673" font-family="'Segoe UI',Arial,sans-serif" font-size="11">Familiaridade varia conforme a tecnologia e o contexto de uso.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="394" viewBox="0 0 900 394" role="img" aria-labelledby="stk-title stk-desc">
+  <title id="stk-title">Tecnologias e ferramentas</title>
+  <desc id="stk-desc">Stack agrupada por área: frontend, backend e APIs, dados e mobile, infraestrutura e ferramentas. A seleção reflete tecnologias usadas em projetos, sem indicar níveis iguais de proficiência.</desc>
+  <defs>
+    <clipPath id="stk-clip-0"><rect x="24" y="52" width="418" height="131" rx="12"/></clipPath><linearGradient id="stk-grad-0" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#0A7C59"/><stop offset="100%" stop-color="#0D9488"/></linearGradient><clipPath id="stk-clip-1"><rect x="458" y="52" width="418" height="131" rx="12"/></clipPath><linearGradient id="stk-grad-1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#0D9488"/><stop offset="100%" stop-color="#0969DA"/></linearGradient><clipPath id="stk-clip-2"><rect x="24" y="199" width="418" height="131" rx="12"/></clipPath><linearGradient id="stk-grad-2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#0969DA"/><stop offset="100%" stop-color="#0D9488"/></linearGradient><clipPath id="stk-clip-3"><rect x="458" y="199" width="418" height="131" rx="12"/></clipPath><linearGradient id="stk-grad-3" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#0A7C59"/><stop offset="100%" stop-color="#0969DA"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="392" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="24" y="33" fill="#1F2328" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.2">STACK &amp; FERRAMENTAS</text>
+  <text x="876" y="33" text-anchor="end" fill="#57606A" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10" letter-spacing="0.8">TECNOLOGIAS APLICADAS EM PROJETOS</text>
+  <g>
+    <g clip-path="url(#stk-clip-0)">
+      <rect x="24" y="52" width="418" height="131" fill="#F6F8FA"/>
+      <rect x="24" y="52" width="418" height="2.6" fill="url(#stk-grad-0)"/>
+    </g>
+    <rect x="24" y="52" width="418" height="131" rx="12" fill="none" stroke="#D0D7DE"/>
+    <g transform="translate(44 69) scale(0.94)"><rect x="1.8" y="2.5" width="12.4" height="11" rx="1.8" fill="none" stroke="#0A7C59" stroke-width="1.55"/><path d="M1.8 6h12.4M6 6v7.5" stroke="#0A7C59" stroke-width="1.55"/></g>
+    <text x="67" y="80.5" fill="#1F2328" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11" font-weight="700" letter-spacing="1">FRONTEND</text>
+    <rect x="396" y="68" width="26" height="17" rx="8.5" fill="#0A7C59" fill-opacity="0.11"/>
+    <text x="409" y="80" text-anchor="middle" fill="#0A7C59" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.5" font-weight="700">07</text>
+    <rect x="44" y="100" width="50.6" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="69.3" y="116.67" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">React</text>
+  <rect x="101.6" y="100" width="63.2" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="133.2" y="116.67" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Next.js</text>
+  <rect x="171.8" y="100" width="82.2" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="212.9" y="116.67" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">TypeScript</text>
+  <rect x="261" y="100" width="82.2" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="302.1" y="116.67" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">JavaScript</text>
+  <rect x="44" y="135" width="94.8" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="91.4" y="151.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Tailwind CSS</text>
+  <rect x="145.8" y="135" width="44.3" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="167.95" y="151.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">HTML</text>
+  <rect x="197.1" y="135" width="38" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="216.1" y="151.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">CSS</text>
+  </g><g>
+    <g clip-path="url(#stk-clip-1)">
+      <rect x="458" y="52" width="418" height="131" fill="#F6F8FA"/>
+      <rect x="458" y="52" width="418" height="2.6" fill="url(#stk-grad-1)"/>
+    </g>
+    <rect x="458" y="52" width="418" height="131" rx="12" fill="none" stroke="#D0D7DE"/>
+    <g transform="translate(478 69) scale(0.94)"><rect x="1.8" y="2.5" width="12.4" height="11" rx="1.8" fill="none" stroke="#0D9488" stroke-width="1.55"/><path d="M4.8 6.3 7.2 8.2 4.8 10.1M8.2 10.1h3" fill="none" stroke="#0D9488" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="501" y="80.5" fill="#1F2328" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11" font-weight="700" letter-spacing="1">BACKEND &amp; APIs</text>
+    <rect x="830" y="68" width="26" height="17" rx="8.5" fill="#0D9488" fill-opacity="0.11"/>
+    <text x="843" y="80" text-anchor="middle" fill="#0D9488" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.5" font-weight="700">06</text>
+    <rect x="478" y="100" width="31.8" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="493.9" y="116.67" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Go</text>
+  <rect x="516.8" y="100" width="63.2" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="548.4" y="116.67" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Node.js</text>
+  <rect x="587" y="100" width="57" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="615.5" y="116.67" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">NestJS</text>
+  <rect x="651" y="100" width="44.3" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="673.15" y="116.67" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Java</text>
+  <rect x="702.3" y="100" width="88.5" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="746.55" y="116.67" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Spring Boot</text>
+  <rect x="478" y="135" width="76" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="516" y="151.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">REST APIs</text>
+  </g><g>
+    <g clip-path="url(#stk-clip-2)">
+      <rect x="24" y="199" width="418" height="131" fill="#F6F8FA"/>
+      <rect x="24" y="199" width="418" height="2.6" fill="url(#stk-grad-2)"/>
+    </g>
+    <rect x="24" y="199" width="418" height="131" rx="12" fill="none" stroke="#D0D7DE"/>
+    <g transform="translate(44 216) scale(0.94)"><ellipse cx="8" cy="3.8" rx="5.2" ry="2.1" fill="none" stroke="#0969DA" stroke-width="1.55"/><path d="M2.8 3.8v8.4c0 1.2 2.3 2.1 5.2 2.1s5.2-.9 5.2-2.1V3.8" fill="none" stroke="#0969DA" stroke-width="1.55"/><path d="M2.8 8c0 1.2 2.3 2.1 5.2 2.1s5.2-.9 5.2-2.1" fill="none" stroke="#0969DA" stroke-width="1.55"/></g>
+    <text x="67" y="227.5" fill="#1F2328" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11" font-weight="700" letter-spacing="1">DADOS &amp; MOBILE</text>
+    <rect x="396" y="215" width="26" height="17" rx="8.5" fill="#0969DA" fill-opacity="0.11"/>
+    <text x="409" y="227" text-anchor="middle" fill="#0969DA" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.5" font-weight="700">08</text>
+    <rect x="44" y="247" width="82.2" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="85.1" y="263.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">PostgreSQL</text>
+  <rect x="133.2" y="247" width="50.6" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="158.5" y="263.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">MySQL</text>
+  <rect x="190.8" y="247" width="69.6" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="225.6" y="263.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Supabase</text>
+  <rect x="267.4" y="247" width="57" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="295.9" y="263.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Kotlin</text>
+  <rect x="331.4" y="247" width="63.2" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="363" y="263.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Android</text>
+  <rect x="44" y="282" width="63.2" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="75.6" y="298.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Compose</text>
+  <rect x="114.2" y="282" width="44.3" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="136.35" y="298.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Room</text>
+  <rect x="165.5" y="282" width="76" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="203.5" y="298.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">DataStore</text>
+  </g><g>
+    <g clip-path="url(#stk-clip-3)">
+      <rect x="458" y="199" width="418" height="131" fill="#F6F8FA"/>
+      <rect x="458" y="199" width="418" height="2.6" fill="url(#stk-grad-3)"/>
+    </g>
+    <rect x="458" y="199" width="418" height="131" rx="12" fill="none" stroke="#D0D7DE"/>
+    <g transform="translate(478 216) scale(0.94)"><path d="M4.4 12.6h7.4a2.7 2.7 0 0 0 .4-5.4A4.1 4.1 0 0 0 4.3 6a3 3 0 0 0 .1 6.6Z" fill="none" stroke="#0A7C59" stroke-width="1.55" stroke-linejoin="round"/></g>
+    <text x="501" y="227.5" fill="#1F2328" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11" font-weight="700" letter-spacing="1">INFRA &amp; FERRAMENTAS</text>
+    <rect x="830" y="215" width="26" height="17" rx="8.5" fill="#0A7C59" fill-opacity="0.11"/>
+    <text x="843" y="227" text-anchor="middle" fill="#0A7C59" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.5" font-weight="700">09</text>
+    <rect x="478" y="247" width="50.6" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="503.3" y="263.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Linux</text>
+  <rect x="535.6" y="247" width="57" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="564.1" y="263.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Docker</text>
+  <rect x="599.6" y="247" width="50.6" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="624.9" y="263.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Nginx</text>
+  <rect x="657.2" y="247" width="82.2" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="698.3" y="263.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Cloudflare</text>
+  <rect x="746.4" y="247" width="38" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="765.4" y="263.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">VPS</text>
+  <rect x="791.4" y="247" width="50.6" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="816.7" y="263.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">CI/CD</text>
+  <rect x="478" y="282" width="38" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="497" y="298.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Git</text>
+  <rect x="523" y="282" width="57" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="551.5" y="298.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">GitHub</text>
+  <rect x="587" y="282" width="57" height="26" rx="6.5" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="615.5" y="298.68" text-anchor="middle" fill="#24292F" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">GitLab</text>
+  </g>
+  <path d="M24 348H876" stroke="#DCE2E8" stroke-width="1"/>
+  <g transform="translate(24 361.5) scale(0.81)"><circle cx="8" cy="8" r="6" fill="none" stroke="#57606A" stroke-width="1.4"/><path d="M8 7.3v3.8M8 4.9v.3" stroke="#57606A" stroke-width="1.4" stroke-linecap="round"/></g>
+  <text x="43" y="372" fill="#57606A" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.2">Familiaridade varia conforme a tecnologia e o contexto de uso.</text>
 </svg>

@@ -1,14 +1,127 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="396" viewBox="0 0 900 396" role="img" aria-labelledby="title desc">
-  <title id="title">Projetos em destaque</title><desc id="desc">A Ciência da Lua, Pulse e TopoDesk.</desc>
-  <rect x="1" y="1" width="898" height="394" rx="14" fill="#0B0D10" stroke="#26303B"/>
-  <g fill="#11151B" stroke="#26303B"><rect x="16" y="16" width="868" height="120" rx="10"/><rect x="16" y="148" width="278" height="120" rx="10"/><rect x="311" y="148" width="278" height="120" rx="10"/><rect x="606" y="148" width="278" height="120" rx="10"/></g>
-  <g fill="#3DDC97" font-family="'JetBrains Mono',Consolas,monospace" font-size="9" letter-spacing=".7"><text x="34" y="39">01 / PRODUTO EM PRODUÇÃO</text><text x="31" y="171">02 / ANDROID · OFFLINE-FIRST</text><text x="326" y="171">03 / DESKTOP · TOPOGRAFIA</text><text x="621" y="171">04 / SISTEMA DE GESTÃO</text></g>
-  <g fill="#E6EDF3" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="700"><text x="34" y="68">A Ciência da Lua</text><text x="31" y="202">Pulse</text><text x="326" y="202">TopoDesk</text><text x="621" y="202">Fitzone</text></g>
-  <g fill="#89939F" font-family="'Segoe UI',Arial,sans-serif" font-size="11"><text x="34" y="91">SaaS de materiais didáticos, desenvolvido de ponta a ponta: pagamentos, webhooks,</text><text x="34" y="108">autenticação, clientes, operação em produção e migração do backend Node.js para Go.</text><text x="31" y="226">App fitness nativo com</text><text x="31" y="243">treinos e histórico offline-first.</text><text x="326" y="226">Desktop para levantamento</text><text x="326" y="243">topográfico e processamento.</text><text x="621" y="226">Sistema ERP para</text><text x="621" y="243">gestão empresarial.</text></g>
-  <g fill="#89939F" font-family="'JetBrains Mono',Consolas,monospace" font-size="9"><text x="31" y="261">Kotlin · Compose · Room · DataStore</text><text x="326" y="261">React · TypeScript · Go · Wails</text><text x="621" y="261">FITZONE</text></g>
-  <text x="34" y="128" fill="#3DDC97" font-family="'JetBrains Mono',Consolas,monospace" font-size="10">Next.js · Go · PostgreSQL · Docker · Nginx · Cloudflare · Mercado Pago</text>
-  <rect x="16" y="280" width="868" height="98" rx="10" fill="#11151B" stroke="#26303B"/>
-  <text x="34" y="305" fill="#3DDC97" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" letter-spacing="1">ENGENHARIA EM PRODUÇÃO</text>
-  <text x="34" y="331" fill="#E6EDF3" font-family="'Segoe UI',Arial,sans-serif" font-size="13">Integração de pagamentos e webhooks · Arquitetura full stack · Deploy e manutenção</text>
-  <text x="34" y="356" fill="#89939F" font-family="'JetBrains Mono',Consolas,monospace" font-size="11">Migração de backend Node.js → Go · Otimização de infraestrutura documentada abaixo</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="515" viewBox="0 0 900 515" role="img" aria-labelledby="prj-title prj-desc">
+  <title id="prj-title">Projetos em destaque</title>
+  <desc id="prj-desc">A Ciência da Lua, Pulse, TopoDesk e Fitzone.</desc>
+  <defs>
+    <clipPath id="prj-feat-clip"><rect x="24" y="52" width="852" height="160" rx="12"/></clipPath><linearGradient id="prj-feat-bar" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#3DDC97"/><stop offset="60%" stop-color="#2EC4B6"/><stop offset="100%" stop-color="#58A6FF"/></linearGradient><linearGradient id="prj-sheen" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#E6EDF3" stop-opacity="0"/><stop offset="50%" stop-color="#E6EDF3" stop-opacity="0.7"/><stop offset="100%" stop-color="#E6EDF3" stop-opacity="0"/></linearGradient><clipPath id="prj-sec-clip-0"><rect x="24" y="228" width="274" height="157" rx="12"/></clipPath><linearGradient id="prj-sec-grad-0" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#2EC4B6"/><stop offset="100%" stop-color="#3DDC97"/></linearGradient><clipPath id="prj-sec-clip-1"><rect x="313" y="228" width="274" height="157" rx="12"/></clipPath><linearGradient id="prj-sec-grad-1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#58A6FF"/><stop offset="100%" stop-color="#2EC4B6"/></linearGradient><clipPath id="prj-sec-clip-2"><rect x="602" y="228" width="274" height="157" rx="12"/></clipPath><linearGradient id="prj-sec-grad-2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#8B949E"/><stop offset="100%" stop-color="#2EC4B6"/></linearGradient><clipPath id="prj-bn-clip"><rect x="24" y="401" width="852" height="92" rx="12"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="898" height="513" rx="16" fill="#0D1117" stroke="#2B3440"/>
+  <text x="24" y="33" fill="#E6EDF3" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.2">PROJETOS EM DESTAQUE</text>
+  <text x="876" y="33" text-anchor="end" fill="#8B949E" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10" letter-spacing="0.8">04 PROJETOS</text>
+
+  <!-- Featured Card: A Ciência da Lua -->
+  <g>
+    <g clip-path="url(#prj-feat-clip)">
+      <rect x="24" y="52" width="852" height="160" fill="#161B22"/>
+      <rect x="24" y="52" width="852" height="3" fill="url(#prj-feat-bar)"/>
+      <!-- Subtle traveling sheen across top accent bar -->
+      <rect x="-140" y="52" width="140" height="3" fill="url(#prj-sheen)">
+        <animate attributeName="x" values="-140;916;916" keyTimes="0;0.35;1" dur="7s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="835" cy="110" r="88" fill="#3DDC97" fill-opacity="0.045"/>
+    </g>
+    <rect x="24" y="52" width="852" height="160" rx="12" fill="none" stroke="#245C46"/>
+
+    <g transform="translate(46 71) scale(0.94)"><circle cx="8" cy="8" r="6" fill="none" stroke="#3DDC97" stroke-width="1.55"/><ellipse cx="8" cy="8" rx="2.7" ry="6" fill="none" stroke="#3DDC97" stroke-width="1.395"/><path d="M2.3 8h11.4" stroke="#3DDC97" stroke-width="1.395"/></g>
+    <text x="68" y="82.5" fill="#3DDC97" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10" font-weight="700" letter-spacing="0.9">01 / PRODUTO EM PRODUÇÃO</text>
+
+    <!-- Pulsing LIVE Badge -->
+    <rect x="799.7" y="70" width="54.3" height="22" rx="11" fill="#3DDC97" fill-opacity="0.13" stroke="#245C46"/>
+    <circle cx="811.7" cy="81" r="3.4" fill="none" stroke="#3DDC97" stroke-width="1.2" opacity="0.7">
+      <animate attributeName="r" values="3.4;8;8" keyTimes="0;0.65;1" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;0;0" keyTimes="0;0.65;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="811.7" cy="81" r="3.1" fill="#3DDC97"/>
+    <text x="820.7" y="84.5" fill="#56E3A6" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.5" font-weight="700" letter-spacing="1.1">LIVE</text>
+
+    <text x="46" y="108" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="21" font-weight="700">A Ciência da Lua</text>
+    <text x="854" y="106" text-anchor="end" fill="#8B949E" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">acienciadalua.com.br</text>
+
+    <text x="46" y="130" fill="#AEB9C6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.6">SaaS de materiais didáticos, desenvolvido de ponta a ponta: pagamentos, webhooks,</text>
+    <text x="46" y="148" fill="#AEB9C6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.6">autenticação, clientes, operação em produção e migração do backend Node.js para Go.</text>
+
+    <rect x="46" y="166" width="65.2" height="25" rx="6.5" fill="#3DDC97" fill-opacity="0.13" stroke="#245C46"/>
+  <text x="78.6" y="182.18" text-anchor="middle" fill="#56E3A6" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Next.js</text>
+  <rect x="118.2" y="166" width="33.8" height="25" rx="6.5" fill="#3DDC97" fill-opacity="0.13" stroke="#245C46"/>
+  <text x="135.1" y="182.18" text-anchor="middle" fill="#56E3A6" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Go</text>
+  <rect x="159" y="166" width="84.2" height="25" rx="6.5" fill="#3DDC97" fill-opacity="0.13" stroke="#245C46"/>
+  <text x="201.1" y="182.18" text-anchor="middle" fill="#56E3A6" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">PostgreSQL</text>
+  <rect x="250.2" y="166" width="59" height="25" rx="6.5" fill="#3DDC97" fill-opacity="0.13" stroke="#245C46"/>
+  <text x="279.7" y="182.18" text-anchor="middle" fill="#56E3A6" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Docker</text>
+  <rect x="316.2" y="166" width="52.6" height="25" rx="6.5" fill="#3DDC97" fill-opacity="0.13" stroke="#245C46"/>
+  <text x="342.5" y="182.18" text-anchor="middle" fill="#56E3A6" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Nginx</text>
+  <rect x="375.8" y="166" width="84.2" height="25" rx="6.5" fill="#3DDC97" fill-opacity="0.13" stroke="#245C46"/>
+  <text x="417.9" y="182.18" text-anchor="middle" fill="#56E3A6" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Cloudflare</text>
+  <rect x="467" y="166" width="96.8" height="25" rx="6.5" fill="#3DDC97" fill-opacity="0.13" stroke="#245C46"/>
+  <text x="515.4" y="182.18" text-anchor="middle" fill="#56E3A6" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.5">Mercado Pago</text>
+  </g>
+
+  <!-- Secondary Cards -->
+  <g>
+    <g clip-path="url(#prj-sec-clip-0)">
+      <rect x="24" y="228" width="274" height="157" fill="#161B22"/>
+      <rect x="24" y="228" width="274" height="2.6" fill="url(#prj-sec-grad-0)"/>
+    </g>
+    <rect x="24" y="228" width="274" height="157" rx="12" fill="none" stroke="#2B3440"/>
+    <text x="40" y="254" fill="#3DDC97" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.0" letter-spacing="0.5">02 / ANDROID · OFFLINE-FIRST</text>
+    <rect x="260" y="241" width="22" height="22" rx="6" fill="#2EC4B6" fill-opacity="0.13"/>
+    <g transform="translate(264.5 245.5) scale(0.81)"><rect x="4" y="1.6" width="8" height="12.8" rx="1.8" fill="none" stroke="#2EC4B6" stroke-width="1.5"/><path d="M6.8 12.1h2.4" stroke="#2EC4B6" stroke-width="1.5" stroke-linecap="round"/></g>
+    <text x="40" y="280" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700">Pulse</text>
+    <text x="40" y="302" fill="#AEB9C6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.0"><tspan x="40" dy="0">App fitness nativo com</tspan><tspan x="40" dy="17.5">treinos e histórico offline-first.</tspan></text>
+    <path d="M40 328H282" stroke="#232C37" stroke-width="0.9"/>
+    <rect x="40" y="340" width="47.1" height="23" rx="6" fill="#0D1117" stroke="#30363D"/>
+  <text x="63.55" y="354.72" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.2">Kotlin</text>
+  <rect x="91.9" y="340" width="52.6" height="23" rx="6" fill="#0D1117" stroke="#30363D"/>
+  <text x="118.2" y="354.72" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.2">Compose</text>
+  <rect x="149.3" y="340" width="35.9" height="23" rx="6" fill="#0D1117" stroke="#30363D"/>
+  <text x="167.25" y="354.72" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.2">Room</text>
+  <rect x="190" y="340" width="63.9" height="23" rx="6" fill="#0D1117" stroke="#30363D"/>
+  <text x="221.95" y="354.72" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.2">DataStore</text>
+  </g><g>
+    <g clip-path="url(#prj-sec-clip-1)">
+      <rect x="313" y="228" width="274" height="157" fill="#161B22"/>
+      <rect x="313" y="228" width="274" height="2.6" fill="url(#prj-sec-grad-1)"/>
+    </g>
+    <rect x="313" y="228" width="274" height="157" rx="12" fill="none" stroke="#2B3440"/>
+    <text x="329" y="254" fill="#3DDC97" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.0" letter-spacing="0.5">03 / DESKTOP · TOPOGRAFIA</text>
+    <rect x="549" y="241" width="22" height="22" rx="6" fill="#58A6FF" fill-opacity="0.13"/>
+    <g transform="translate(553.5 245.5) scale(0.81)"><circle cx="8" cy="8" r="6" fill="none" stroke="#58A6FF" stroke-width="1.5"/><path d="M10.8 5.2 9.1 9.1 5.2 10.8 6.9 6.9Z" fill="none" stroke="#58A6FF" stroke-width="1.5" stroke-linejoin="round"/></g>
+    <text x="329" y="280" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700">TopoDesk</text>
+    <text x="329" y="302" fill="#AEB9C6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.0"><tspan x="329" dy="0">Desktop para levantamento</tspan><tspan x="329" dy="17.5">topográfico e processamento.</tspan></text>
+    <path d="M329 328H571" stroke="#232C37" stroke-width="0.9"/>
+    <rect x="329" y="340" width="41.5" height="23" rx="6" fill="#0D1117" stroke="#30363D"/>
+  <text x="349.75" y="354.72" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.2">React</text>
+  <rect x="375.3" y="340" width="69.3" height="23" rx="6" fill="#0D1117" stroke="#30363D"/>
+  <text x="409.95" y="354.72" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.2">TypeScript</text>
+  <rect x="449.4" y="340" width="24.9" height="23" rx="6" fill="#0D1117" stroke="#30363D"/>
+  <text x="461.85" y="354.72" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.2">Go</text>
+  <rect x="479.1" y="340" width="41.5" height="23" rx="6" fill="#0D1117" stroke="#30363D"/>
+  <text x="499.85" y="354.72" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.2">Wails</text>
+  </g><g>
+    <g clip-path="url(#prj-sec-clip-2)">
+      <rect x="602" y="228" width="274" height="157" fill="#161B22"/>
+      <rect x="602" y="228" width="274" height="2.6" fill="url(#prj-sec-grad-2)"/>
+    </g>
+    <rect x="602" y="228" width="274" height="157" rx="12" fill="none" stroke="#2B3440"/>
+    <text x="618" y="254" fill="#8B949E" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.0" letter-spacing="0.5">04 / SISTEMA DE GESTÃO</text>
+    <rect x="838" y="241" width="22" height="22" rx="6" fill="#8B949E" fill-opacity="0.13"/>
+    <g transform="translate(842.5 245.5) scale(0.81)"><rect x="2.2" y="2.2" width="4.8" height="4.8" rx="1.1" fill="none" stroke="#8B949E" stroke-width="1.5"/><rect x="9" y="2.2" width="4.8" height="4.8" rx="1.1" fill="none" stroke="#8B949E" stroke-width="1.5"/><rect x="2.2" y="9" width="4.8" height="4.8" rx="1.1" fill="none" stroke="#8B949E" stroke-width="1.5"/><rect x="9" y="9" width="4.8" height="4.8" rx="1.1" fill="none" stroke="#8B949E" stroke-width="1.5"/></g>
+    <text x="618" y="280" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="700">Fitzone</text>
+    <text x="618" y="302" fill="#AEB9C6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.0"><tspan x="618" dy="0">Sistema ERP para</tspan><tspan x="618" dy="17.5">gestão empresarial.</tspan></text>
+    <path d="M618 328H860" stroke="#232C37" stroke-width="0.9"/>
+    <rect x="618" y="340" width="147.3" height="23" rx="6" fill="#0E1319" stroke="#364150" stroke-dasharray="3 2.5"/>
+  <text x="691.65" y="354.72" text-anchor="middle" fill="#8B949E" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.2">ERP · Gestão Empresarial</text>
+  </g>
+
+  <!-- Bottom Summary Strip -->
+  <g>
+    <g clip-path="url(#prj-bn-clip)">
+      <rect x="24" y="401" width="852" height="92" fill="#161B22"/>
+      <path d="M 26 401 H 27.5 V 493 H 26 Q 24 493 24 491 V 403 Q 24 401 26 401 Z" fill="#3DDC97"/>
+    </g>
+    <rect x="24" y="401" width="852" height="92" rx="12" fill="none" stroke="#2B3440"/>
+    <g transform="translate(46 417) scale(0.94)"><path d="M1.8 8.3h2.8l1.8-4.2 3 7.8 2-4.6h2.8" fill="none" stroke="#3DDC97" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="68" y="428.5" fill="#3DDC97" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10.2" font-weight="700" letter-spacing="1.0">ENGENHARIA EM PRODUÇÃO</text>
+    <text x="46" y="453" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13.2" font-weight="600">Integração de pagamentos e webhooks · Arquitetura full stack · Deploy e manutenção</text>
+    <text x="46" y="475" fill="#8B949E" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11">Migração de backend Node.js → Go · Otimização de infraestrutura documentada abaixo</text>
+  </g>
 </svg>

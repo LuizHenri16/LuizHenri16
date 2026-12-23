@@ -1,21 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="254" viewBox="0 0 900 254" role="img" aria-labelledby="title desc">
-  <title id="title">Luiz Henrique Bastos Santana — Product Engineer</title>
-  <desc id="desc">Construo produtos de software da ideia à produção, combinando engenharia full stack, infraestrutura e pensamento de produto.</desc>
-  <rect x="1" y="1" width="898" height="252" rx="16" fill="#FFFFFF" stroke="#D3DCE4"/>
-  <rect x="1" y="1" width="898" height="38" rx="16" fill="#F4F6F8"/><path d="M1 39h898" stroke="#D3DCE4"/>
-  <circle cx="24" cy="20" r="4" fill="#596673"/><circle cx="40" cy="20" r="4" fill="#596673"/><circle cx="56" cy="20" r="4" fill="#087A50"/>
-  <text x="450" y="24" text-anchor="middle" fill="#596673" font-family="'JetBrains Mono',Consolas,monospace" font-size="11">~/luizhenri16/product-engineer</text>
-  <text x="42" y="91" fill="#596673" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" letter-spacing="2">LUIZ HENRIQUE BASTOS SANTANA</text>
-  <text x="42" y="137" fill="#17212B" font-family="'Segoe UI',Arial,sans-serif" font-size="34" font-weight="700">Product Engineer</text>
-  <text x="42" y="165" fill="#596673" font-family="'JetBrains Mono',Consolas,monospace" font-size="12">FULL STACK DEVELOPMENT · SOFTWARE ARCHITECTURE · DEVOPS</text>
-  <text x="42" y="198" fill="#17212B" font-family="'Segoe UI',Arial,sans-serif" font-size="15">Construo produtos de software da ideia à produção, combinando engenharia full stack,</text>
-  <text x="42" y="220" fill="#17212B" font-family="'Segoe UI',Arial,sans-serif" font-size="15">infraestrutura e pensamento de produto.</text>
-  <g transform="translate(42 235)" fill="none" stroke="#087A50" stroke-width="2">
-    <path d="M12 0H780" stroke="#D3DCE4"/><path d="M12 0H780" stroke-dasharray="34 734" stroke-dashoffset="768"><animate attributeName="stroke-dashoffset" from="768" to="0" dur="7s" repeatCount="indefinite"/></path>
-    <circle cx="12" cy="0" r="4" fill="#087A50"/><circle cx="204" cy="0" r="4" fill="#087A50"/><circle cx="396" cy="0" r="4" fill="#087A50"/><circle cx="588" cy="0" r="4" fill="#087A50"/><circle cx="780" cy="0" r="4" fill="#087A50"/>
-    <circle cx="12" cy="0" r="4" fill="#17212B"><animate attributeName="cx" values="12;204;396;588;780" dur="7s" repeatCount="indefinite"/></circle>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="316" viewBox="0 0 900 316" role="img" aria-labelledby="hdr-title hdr-desc">
+  <title id="hdr-title">Luiz Henrique Bastos Santana — Product Engineer</title>
+  <desc id="hdr-desc">Construo produtos de software da ideia à produção, combinando engenharia full stack, infraestrutura e pensamento de produto.</desc>
+  <defs>
+    <clipPath id="hdr-outer-clip">
+      <rect x="1" y="1" width="898" height="314" rx="16"/>
+    </clipPath>
+    <clipPath id="hdr-beam-clip">
+      <rect x="103" y="250" width="694" height="24"/>
+    </clipPath>
+    <pattern id="hdr-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#57606A" stroke-opacity="0.07" stroke-width="0.7"/>
+    </pattern>
+    <radialGradient id="hdr-glow-1" cx="84%" cy="34%" r="48%">
+      <stop offset="0%" stop-color="#0A7C59" stop-opacity="0.075"/>
+      <stop offset="55%" stop-color="#0D9488" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#0A7C59" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hdr-glow-2" cx="14%" cy="92%" r="42%">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#0969DA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hdr-accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A7C59"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0969DA"/>
+    </linearGradient>
+    <linearGradient id="hdr-beam-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A7C59" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#0D9488" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0A7C59" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base clipped canvas -->
+  <g clip-path="url(#hdr-outer-clip)">
+    <rect x="1" y="1" width="898" height="314" fill="#FFFFFF"/>
+    <rect x="1" y="41" width="898" height="274" fill="url(#hdr-grid)"/>
+    <rect x="1" y="41" width="898" height="274" fill="url(#hdr-glow-1)"/>
+    <rect x="1" y="41" width="898" height="274" fill="url(#hdr-glow-2)"/>
+
+    <!-- Subtle architectural geometric motif on the right -->
+    <g fill="none" stroke="#0A7C59" stroke-opacity="0.13">
+      <circle cx="806" cy="128" r="118" stroke-width="0.9" stroke-dasharray="4 6"/>
+      <circle cx="806" cy="128" r="82" stroke-width="1"/>
+      <circle cx="806" cy="128" r="46" stroke="#0969DA" stroke-width="0.9"/>
+      <path d="M688 128h236M806 10v236" stroke-width="0.6" stroke-opacity="0.5"/>
+    </g>
+    <g fill="#0A7C59" fill-opacity="0.32">
+      <circle cx="724" cy="128" r="2.5"/>
+      <circle cx="806" cy="82" r="2.5"/>
+      <circle cx="852" cy="128" r="2"/>
+    </g>
+
+    <!-- Rounded-top-only chrome bar (flat bottom on y=41) -->
+    <path d="M 16.5 1 H 883.5 Q 899 1 899 16.5 V 41 H 1 V 16.5 Q 1 1 16.5 1 Z" fill="#F6F8FA"/>
+    <path d="M1 1.5H899" stroke="url(#hdr-accent-line)" stroke-width="2" stroke-opacity="0.85"/>
+    <path d="M1 41H899" stroke="#D0D7DE" stroke-width="1"/>
+
+    <!-- Window dots -->
+    <circle cx="24" cy="21" r="4.5" fill="#C2CAD3"/>
+    <circle cx="40" cy="21" r="4.5" fill="#9BA6B2"/>
+    <circle cx="56" cy="21" r="4.5" fill="none" stroke="#0A7C59" stroke-width="1.3" opacity="0.5">
+      <animate attributeName="r" values="4.5;9.5;9.5" keyTimes="0;0.7;1" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0;0" keyTimes="0;0.7;1" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="56" cy="21" r="4.5" fill="#0A7C59"/>
+
+    <text x="450" y="25" text-anchor="middle" fill="#57606A" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11">~/luizhenri16/product-engineer</text>
+
+    <!-- Right branch pill -->
+    <rect x="820.9" y="11" width="59.1" height="20" rx="10" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <g transform="translate(829.9 15.2) scale(0.72)"><circle cx="4.6" cy="3.8" r="1.7" fill="none" stroke="#0A7C59" stroke-width="1.5"/><circle cx="4.6" cy="12.2" r="1.7" fill="none" stroke="#0A7C59" stroke-width="1.5"/><circle cx="11.4" cy="5.4" r="1.7" fill="none" stroke="#0A7C59" stroke-width="1.5"/><path d="M4.6 5.5v5M11.4 7.1c0 2.6-2.4 2.9-5.1 3.7" fill="none" stroke="#0A7C59" stroke-width="1.5" stroke-linecap="round"/></g>
+    <text x="845.9" y="24.5" fill="#57606A" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="10">main</text>
+
+    <!-- Hero Content -->
+    <rect x="44" y="76" width="22" height="2.4" rx="1.2" fill="url(#hdr-accent-line)"/>
+    <text x="74" y="81" fill="#57606A" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" letter-spacing="2">LUIZ HENRIQUE BASTOS SANTANA</text>
+
+    <text x="44" y="132" fill="#1F2328" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8">Product Engineer</text>
+
+    <text x="44" y="162" fill="#57606A" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.2" letter-spacing="0.6">FULL STACK DEVELOPMENT <tspan fill="#0A7C59">·</tspan> SOFTWARE ARCHITECTURE <tspan fill="#0A7C59">·</tspan> DEVOPS</text>
+
+    <text x="44" y="194" fill="#424A53" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15">Construo produtos de software da ideia à produção, combinando engenharia full stack,</text>
+    <text x="44" y="216" fill="#424A53" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15">infraestrutura e pensamento de produto.</text>
+
+    <!-- Recessed Pipeline Strip -->
+    <rect x="44" y="240" width="812" height="58" rx="12" fill="#EDF1F5" stroke="#D0D7DE"/>
+
+    <!-- Base Track -->
+    <path d="M110 262H790" stroke="#B8C2CC" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Traveling Beam + Dot (locked inside one <g> so they never desync) -->
+    <g clip-path="url(#hdr-beam-clip)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;680 0;680 0" keyTimes="0;0.78;1" dur="6.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.78;0.88;1" dur="6.0s" repeatCount="indefinite"/>
+        <rect x="14" y="260.5" width="96" height="3" rx="1.5" fill="url(#hdr-beam-grad)"/>
+        <circle cx="110" cy="262" r="7.5" fill="#0A7C59" fill-opacity="0.28"/>
+        <circle cx="110" cy="262" r="3.8" fill="#FFFFFF"/>
+      </g>
+    </g>
+
+    <!-- Pipeline Nodes & Synced Ripples -->
+    <circle cx="110" cy="262" r="4" fill="none" stroke="#0A7C59" stroke-width="1.3" opacity="0"><animate attributeName="r" values="4; 13; 15; 15" keyTimes="0; 0.01; 0.14; 1" dur="6.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7; 0.28; 0; 0" keyTimes="0; 0.01; 0.14; 1" dur="6.0s" repeatCount="indefinite"/></circle><circle cx="110" cy="262" r="6.2" fill="#EDF1F5" stroke="#B8C2CC" stroke-width="1.2"/><circle cx="110" cy="262" r="3.4" fill="#0A7C59"><animate attributeName="fill" values="#FFFFFF; #0A7C59; #0A7C59; #0A7C59" keyTimes="0; 0.02; 0.14; 1" dur="6.0s" repeatCount="indefinite"/></circle><circle cx="280" cy="262" r="4" fill="none" stroke="#0A7C59" stroke-width="1.3" opacity="0"><animate attributeName="r" values="4; 4; 7; 15; 15" keyTimes="0; 0.15; 0.2; 0.34; 1" dur="6.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0; 0; 0.65; 0; 0" keyTimes="0; 0.15; 0.2; 0.34; 1" dur="6.0s" repeatCount="indefinite"/></circle><circle cx="280" cy="262" r="6.2" fill="#EDF1F5" stroke="#B8C2CC" stroke-width="1.2"/><circle cx="280" cy="262" r="3.4" fill="#0A7C59"><animate attributeName="fill" values="#0A7C59; #0A7C59; #FFFFFF; #0A7C59; #0A7C59" keyTimes="0; 0.15; 0.2; 0.34; 1" dur="6.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="262" r="4" fill="none" stroke="#0A7C59" stroke-width="1.3" opacity="0"><animate attributeName="r" values="4; 4; 7; 15; 15" keyTimes="0; 0.35; 0.39; 0.53; 1" dur="6.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0; 0; 0.65; 0; 0" keyTimes="0; 0.35; 0.39; 0.53; 1" dur="6.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="262" r="6.2" fill="#EDF1F5" stroke="#B8C2CC" stroke-width="1.2"/><circle cx="450" cy="262" r="3.4" fill="#0A7C59"><animate attributeName="fill" values="#0A7C59; #0A7C59; #FFFFFF; #0A7C59; #0A7C59" keyTimes="0; 0.35; 0.39; 0.53; 1" dur="6.0s" repeatCount="indefinite"/></circle><circle cx="620" cy="262" r="4" fill="none" stroke="#0A7C59" stroke-width="1.3" opacity="0"><animate attributeName="r" values="4; 4; 7; 15; 15" keyTimes="0; 0.55; 0.58; 0.72; 1" dur="6.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0; 0; 0.65; 0; 0" keyTimes="0; 0.55; 0.58; 0.72; 1" dur="6.0s" repeatCount="indefinite"/></circle><circle cx="620" cy="262" r="6.2" fill="#EDF1F5" stroke="#B8C2CC" stroke-width="1.2"/><circle cx="620" cy="262" r="3.4" fill="#0A7C59"><animate attributeName="fill" values="#0A7C59; #0A7C59; #FFFFFF; #0A7C59; #0A7C59" keyTimes="0; 0.55; 0.58; 0.72; 1" dur="6.0s" repeatCount="indefinite"/></circle><circle cx="790" cy="262" r="4" fill="none" stroke="#0A7C59" stroke-width="1.3" opacity="0"><animate attributeName="r" values="4; 4; 7; 15; 15" keyTimes="0; 0.74; 0.78; 0.92; 1" dur="6.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0; 0; 0.65; 0; 0" keyTimes="0; 0.74; 0.78; 0.92; 1" dur="6.0s" repeatCount="indefinite"/></circle><circle cx="790" cy="262" r="6.2" fill="#EDF1F5" stroke="#B8C2CC" stroke-width="1.2"/><circle cx="790" cy="262" r="3.4" fill="#0A7C59"><animate attributeName="fill" values="#0A7C59; #0A7C59; #FFFFFF; #0A7C59; #0A7C59" keyTimes="0; 0.74; 0.78; 0.92; 1" dur="6.0s" repeatCount="indefinite"/></circle>
+    <text x="110" y="286" text-anchor="middle" fill="#57606A" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.5" letter-spacing="1.2">IDEIA<animate attributeName="fill" values="#1F2328; #076346; #57606A; #57606A" keyTimes="0; 0.02; 0.14; 1" dur="6.0s" repeatCount="indefinite"/></text><text x="280" y="286" text-anchor="middle" fill="#57606A" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.5" letter-spacing="1.2">DESIGN<animate attributeName="fill" values="#57606A; #57606A; #1F2328; #57606A; #57606A" keyTimes="0; 0.15; 0.2; 0.34; 1" dur="6.0s" repeatCount="indefinite"/></text><text x="450" y="286" text-anchor="middle" fill="#57606A" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.5" letter-spacing="1.2">ENGENHARIA<animate attributeName="fill" values="#57606A; #57606A; #1F2328; #57606A; #57606A" keyTimes="0; 0.35; 0.39; 0.53; 1" dur="6.0s" repeatCount="indefinite"/></text><text x="620" y="286" text-anchor="middle" fill="#57606A" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.5" letter-spacing="1.2">DEPLOY<animate attributeName="fill" values="#57606A; #57606A; #1F2328; #57606A; #57606A" keyTimes="0; 0.55; 0.58; 0.72; 1" dur="6.0s" repeatCount="indefinite"/></text><text x="790" y="286" text-anchor="middle" fill="#57606A" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="9.5" letter-spacing="1.2">PRODUTO<animate attributeName="fill" values="#57606A; #57606A; #1F2328; #57606A; #57606A" keyTimes="0; 0.74; 0.78; 0.92; 1" dur="6.0s" repeatCount="indefinite"/></text>
   </g>
-  <g fill="#596673" font-family="'JetBrains Mono',Consolas,monospace" font-size="9" text-anchor="middle">
-    <text x="54" y="250">IDEIA</text><text x="246" y="250">DESIGN</text><text x="438" y="250">ENGENHARIA</text><text x="630" y="250">DEPLOY</text><text x="822" y="250">PRODUTO</text>
-  </g>
+
+  <!-- Crisp Outer Border (never clipped) -->
+  <rect x="1" y="1" width="898" height="314" rx="16" fill="none" stroke="#D0D7DE"/>
 </svg>
